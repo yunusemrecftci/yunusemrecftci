@@ -1,6 +1,6 @@
 # Yunus Emre Çiftçi
 
-Electronics engineering student at Gebze Technical University. Embedded systems, PCB design (KiCad), RF, sensor data.
+Electronics engineering student at Gebze Technical University. Embedded systems, PCB design, RF, sensor data.
 
 ### Projects
 
